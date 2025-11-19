@@ -1,0 +1,264 @@
+{
+	"research": {
+		"More Chickens": 5,
+		"More Pigs": 3,
+		"More Cows": 3,
+		"More Sheep": 3,
+		"Advanced Mining": 1,
+		"Advanced Logging": 1
+	},
+	"collection": 6400,
+	"slots": {
+		"farm": [
+			36,
+			4
+		],
+		"orchard": [
+			16,
+			4
+		],
+		"nursery": [
+			6,
+			2
+		],
+		"Café Manjuu": 2,
+		"Golden Koi Restaurant": 2,
+		"Polar Bear Teahouse": 2,
+		"Manjuu Eatery": 2,
+		"Fin-'n'-Feather Grill": 2,
+		"mine": 4,
+		"forest": 4,
+		"Lumber Processing": 2,
+		"Machinery Production": 2,
+		"Arts & Crafts": 2,
+		"Electronic Production": 2
+	},
+	"extra daily": {
+		"Fresh Honey": 6,
+		"Peanuts": 24,
+		"Matsutake": 6,
+		"Autumn Chrysanthemum": 8,
+		"Reed Flowers": 16,
+		"Poultry": 30,
+		"Coal": 144,
+		"Raw Timber": 144,
+		"Tofu": 2
+	},
+	"daily drinks": 3000,
+	"factories": {
+		"Lumber Processing": [
+			"Paper",
+			"Notebook",
+			"Chair and Desk",
+			"Choice Wooden Barrel",
+			"Filing Cabinet"
+		],
+		"Machinery Production": [
+			"Charcoal Brush",
+			"Nails",
+			"Cable",
+			"Chemicals",
+			"Gunpowder",
+			"Utensils"
+		],
+		"Arts & Crafts": [
+			"Cloth",
+			"Leather",
+			"Rope",
+			"Gloves",
+			"Aroma Sachet",
+			"Shoes",
+			"Wound Dressings",
+			"Autumn Bouquet",
+			"Peanut Oil"
+		],
+		"Electronic Production": [
+			"Ink Cartridge",
+			"Clock",
+			"Battery",
+			"Water Filter"
+		]
+	},
+	"shops": {
+		"Café Manjuu": {
+			"rank": "diamond",
+			"meals": [
+				"Omelette",
+				"Iced Coffee",
+				"Cheese",
+				"Latte",
+				"Citrus Coffee",
+				"Strawberry Milkshake",
+				"Morning Light Energy Combo",
+				"The Wake-Up Call",
+				"Fruity & Fruitier"
+			]
+		},
+		"Golden Koi Restaurant": {
+			"rank": "diamond",
+			"meals": [
+				"Tofu",
+				"Tofu with Minced Meat",
+				"Omurice",
+				"Cabbage and Tofu Soup",
+				"Vegetable Salad",
+				"Classic Tofu Combo",
+				"Hearty Meal",
+				"Dried Persimmon",
+				"Matsutake and Chicken Soup"
+			]
+		},
+		"Polar Bear Teahouse": {
+			"rank": "diamond",
+			"meals": [
+				"Apple Juice",
+				"Banana and Mango Juice",
+				"Honey and Lemon Water",
+				"Strawberry Lemon Drink",
+				"Lavender Tea",
+				"Strawberry Honey Frappé",
+				"Floral and Fruity",
+				"Colorful Fruit Paradise",
+				"Sunny Honey",
+				"Carrot and Pear Juice",
+				"Chrysanthemum Tea"
+			]
+		},
+		"Manjuu Eatery": {
+			"rank": "diamond",
+			"meals": [
+				"Corn Cup",
+				"Apple Pie",
+				"Orange Pie",
+				"Sticky Rice with Mango",
+				"Banana Crêpe",
+				"Strawberry Charlotte",
+				"Succulently Sweet",
+				"Orchard Duo",
+				"Berry and Orange Dessert"
+			]
+		},
+		"Fin-'n'-Feather Grill": {
+			"rank": "diamond",
+			"meals": [
+				"Coal-Roasted Skewer",
+				"Chicken and Potato Hors d'Oeuvre",
+				"Stir-Fried Chicken",
+				"Rolled Carrot Omelette",
+				"Steak Bowl",
+				"The Carne-val",
+				"Double Energy Combo"
+			]
+		}
+	},
+	"not sellable": ["Dried Persimmon", "Matsutake and Chicken Soup", "Carrot and Pear Juice", "Chrysanthemum Tea"],
+	"production": [
+		"Raw Timber",
+		"Workable Wood",
+		"Premium Wood",
+		"Elegant Wood",
+		"Coal",
+		"Copper Ore",
+		"Bauxite Ore",
+		"Iron Ore",
+		"Sulfur",
+		"Silver Ore"
+	],
+	"season pts weight": 0,
+	"profit weight": 10,
+	"ignore cost": false,
+	"characters": {
+		"Manual": [
+			1,
+			1
+		],
+		"Workerjuu": [
+			1,
+			1
+		],
+		"Saratoga": [
+			50,
+			10
+		],
+		"New Jersey": [
+			50,
+			10
+		],
+		"Cheshire": [
+			50,
+			10
+		],
+		"Amagi-chan": [
+			50,
+			10
+		],
+		"Tashkent": [
+			50,
+			10
+		],
+		"Le Malin": [
+			50,
+			10
+		],
+		"Shimakaze": [
+			50,
+			10
+		],
+		"Hood": [
+			50,
+			10
+		],
+		"Unicorn": [
+			50,
+			10
+		],
+		"Taihou": [
+			50,
+			10
+		],
+		"Akashi": [
+			50,
+			10
+		],
+		"Prinz Eugen": [
+			50,
+			10
+		],
+		"Ying Swei": [
+			50,
+			10
+		],
+		"Chao Ho": [
+			50,
+			10
+		],
+		"Leonardo da Vinci": [
+			50,
+			10
+		]
+	},
+	"books": {
+		"Saratoga": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"New Jersey": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Cheshire": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Amagi-chan": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Tashkent": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Hood": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Unicorn": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Shimakaze": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Taihou": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Akashi": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Prinz Eugen": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Ying Swei": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Chao Ho": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Leonardo da Vinci": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300},
+		"Le Malin": {"Farming": 300, "Gathering": 300, "Husbandry": 300, "Cooking": 300, "Managing": 300, "Manufacturing": 300}
+	},
+	"use books as override": true,
+	"hours per day": 24,
+	"number of days": 100,
+	"max project runs per day": 1000,
+	"time limit": 60,
+	"gap": 0.01,
+	"print log": true
+}
